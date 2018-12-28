@@ -1,0 +1,1 @@
+For all your prodekanus-docker-compose wiki needs, we refer to the [web wiki](https://github.com/TK-IT/web/wiki).
